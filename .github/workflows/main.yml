@@ -12,5 +12,7 @@ jobs:
       - run: quarto render qgp.ipynb --execute --to pdf
       - uses: actions/upload-artifact@v7
         with:
-          path: qgp.pdf evolution.gif
+          path: |
+            qgp.pdf
+            evolution.gif
           archive: false
