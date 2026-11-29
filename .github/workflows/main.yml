@@ -4,7 +4,7 @@ jobs:
   main:
     runs-on: ubuntu-latest
     steps:
-      - run: pip install nbformat nbclient ipykernel
+      - run: pip install nbformat nbclient ipykernel numpy matplotlib PyMPDATA open_atmos_jupyter_utils
       - uses: actions/checkout@v7
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
