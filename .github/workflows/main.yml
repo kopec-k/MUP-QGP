@@ -15,4 +15,3 @@ jobs:
           path: |
             qgp.pdf
             evolution.gif
-          archive: false
